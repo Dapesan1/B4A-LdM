@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LightTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:colorPrimary">@color/actionbar</item>
+        <item name="android:colorPrimaryDark">@color/statusbar</item>
+		<item name="android:colorAccent">#12DB00</item> <!-- checkboxes, switches, msgbox buttons in Android 6.x -->
+		<item name="android:itemBackground">@color/actionbar</item>  
+		<item name="android:textColor">#000000</item> <!-- ? --> 
+        <item name="android:textColorPrimary">@color/textColorPrimary</item>	<!-- msgbox text in Android 6.x -->
+		<item name="android:textColorSecondary">@color/textColorPrimary</item> <!-- inactive editText line, scrollbar -->
+		<item name="android:textColorLink">#096E00</item>
+		<item name="android:textColorHighlight">@color/textColorPrimary</item> <!-- menu text, msgbox title -->
+        <item name="android:navigationBarColor">@color/navigationBar</item>
+    </style>
+</resources>

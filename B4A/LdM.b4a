@@ -1,0 +1,622 @@
+﻿Build1=EQUIMODAL,b4a.ldm,EQUIMODAL
+File1=Abajo azul.png
+File10=Continuar azul alargado.png
+File11=Copiar azul.png
+File12=dcha azul.png
+File13=Dialog_Combobox.bal
+File14=editar azul.png
+File15=email azul.png
+File16=exclamacion.png
+File17=Exclamacion-android.png
+File18=filtrar azul.png
+File19=Fondo_Pantalla.png
+File2=actualizar azul.png
+File20=Fondo-azul-1.png
+File21=Grabar azul.png
+File22=hamburger.png
+File23=Interrogante azul.png
+File24=izda azul.png
+File25=LAlbaran_Cabecera_Panel.bal
+File26=LAlbaran_Lineas_Panel.bal
+File27=LAlbaran_Panel.bal
+File28=lista.png
+File29=lista_selec.png
+File3=adjuntar azul.png
+File30=Lista-Albaran.png
+File31=LLdM_Panel.bal
+File32=mano.png
+File33=Menu_Lateral.bal
+File34=Menu_Ppal.bal
+File35=Meter-Negro.png
+File36=pantalla_ppal.png
+File37=pantalla_ppal_ico.jpg
+File38=papelera azul.png
+File39=papelera bn.png
+File4=Albaran.bal
+File40=Sacar-Negro.png
+File41=salir.png
+File42=sumar azul.png
+File43=usuario_ani.bal
+File5=almacen.png
+File6=Arriba azul.png
+File7=buscar azul.png
+File8=camara azul.png
+File9=Configurar.png
+FileGroup1=Default Group
+FileGroup10=Default Group
+FileGroup11=Default Group
+FileGroup12=Default Group
+FileGroup13=Default Group
+FileGroup14=Default Group
+FileGroup15=Default Group
+FileGroup16=Default Group
+FileGroup17=Default Group
+FileGroup18=Default Group
+FileGroup19=Default Group
+FileGroup2=Default Group
+FileGroup20=Default Group
+FileGroup21=Default Group
+FileGroup22=Default Group
+FileGroup23=Default Group
+FileGroup24=Default Group
+FileGroup25=Default Group
+FileGroup26=Default Group
+FileGroup27=Default Group
+FileGroup28=Default Group
+FileGroup29=Default Group
+FileGroup3=Default Group
+FileGroup30=Default Group
+FileGroup31=Default Group
+FileGroup32=Default Group
+FileGroup33=Default Group
+FileGroup34=Default Group
+FileGroup35=Default Group
+FileGroup36=Default Group
+FileGroup37=Default Group
+FileGroup38=Default Group
+FileGroup39=Default Group
+FileGroup4=Default Group
+FileGroup40=Default Group
+FileGroup41=Default Group
+FileGroup42=Default Group
+FileGroup43=Default Group
+FileGroup5=Default Group
+FileGroup6=Default Group
+FileGroup7=Default Group
+FileGroup8=Default Group
+FileGroup9=Default Group
+Group=Default Group
+Library1=as_checkboxadvanced
+Library10=fileprovider
+Library11=javaobject
+Library12=jpegutils
+Library13=json
+Library14=keyvaluestore
+Library15=multiselectspinner
+Library16=net
+Library17=okhttputils2
+Library18=phone
+Library19=reflection
+Library2=as_selectionlist
+Library20=runtimepermissions
+Library21=stringfunctions
+Library22=tabstripviewpager
+Library23=xui views
+Library24=dialogs
+Library3=as_tabmenuadvanced
+Library4=aspopupmenu
+Library5=b4xdrawer
+Library6=b4xpages
+Library7=byteconverter
+Library8=contentresolver
+Library9=core
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~'AddManifestText(~\n~'<uses-sdk android:minSdkVersion="14" android:targetSdkVersion="28"/>~\n~'<supports-screens android:largeScreens="true"~\n~'    android:normalScreens="true"~\n~'    android:smallScreens="true"~\n~'    android:anyDensity="true"/>)~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="14" android:targetSdkVersion="28"/>~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~CreateResourceFromFile(Macro, Themes.LightTheme)~\n~'End of default text.~\n~~\n~'TEXTO PARA CONTROLAR COLORES - https://www.b4x.com/android/forum/threads/theme-colors.87716/~\n~SetApplicationAttribute(android:theme, "@style/LightTheme")~\n~CreateResource(values, colors.xml,~\n~<resources>~\n~    <color name="actionbar">#ff039be5</color>~\n~   <color name="statusbar">#ff006db3</color>~\n~   <color name="textColorPrimary">#ffffffff</color>~\n~   <color name="navigationBar">#ff006db3</color>~\n~   <color name="window">#FF5B7BFF</color>~\n~   <color name="negro">#ff000000</color>~\n~</resources>~\n~)~\n~')~\n~CreateResource(values-v20, theme.xml,~\n~<resources>~\n~    <style name="LightTheme" parent="@android:style/Theme.Material.Light">~\n~        <item name="android:colorPrimary">@color/actionbar</item>~\n~        <item name="android:colorPrimaryDark">@color/statusbar</item>~\n~		<item name="android:colorAccent">#12DB00</item> <!-- checkboxes,, switches,, msgbox buttons in Android 6.x -->~\n~		<item name="android:itemBackground">@color/actionbar</item>  ~\n~		<item name="android:textColor">#000000</item> <!-- ? --> ~\n~        <item name="android:textColorPrimary">@color/textColorPrimary</item>	<!-- msgbox text in Android 6.x -->~\n~		<item name="android:textColorSecondary">@color/textColorPrimary</item> <!-- inactive editText line,, scrollbar -->~\n~		<item name="android:textColorLink">#096E00</item>~\n~		<item name="android:textColorHighlight">@color/textColorPrimary</item> <!-- menu text,, msgbox title -->~\n~        <item name="android:navigationBarColor">@color/navigationBar</item>~\n~    </style>~\n~</resources>~\n~)~\n~CreateResource(values-v14, theme.xml,~\n~<resources>~\n~    <style name="LightTheme" parent="@android:style/Theme.Holo.Light">~\n~       <item name="android:actionBarStyle">@style/CustomActionBarStyle</item>~\n~    </style>~\n~   <style name="CustomActionBarStyle" parent="@android:style/Widget.Holo.Light.ActionBar.Solid.Inverse">~\n~       <item name="android:background">@color/actionbar</item>~\n~   </style>~\n~</resources>~\n~)~\n~'Para la splash screen (Estilo aplicado SOLO a Main)~\n~SetActivityAttribute(Main, android:theme, "@style/DarkTheme")~\n~CreateResource(values, theme.xml,~\n~<resources>~\n~    <style~\n~        name="DarkTheme" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">~\n~		  <item name="android:windowBackground">@color/actionbar</item>~\n~    </style>~\n~</resources>~\n~)~\n~'Camera intent~\n~'AddManifestText(<uses-permission~\n~'	android:name="android.permission.WRITE_EXTERNAL_STORAGE"~\n~'	android:maxSdkVersion="18" />~\n~')~\n~AddManifestText(<uses-permission~\n~   android:name="android.permission.WRITE_EXTERNAL_STORAGE"~\n~   android:maxSdkVersion="19" />~\n~)~\n~AddApplicationText(~\n~  <provider~\n~  android:name="android.support.v4.content.FileProvider"~\n~  android:authorities="$PACKAGE$.provider"~\n~  android:exported="false"~\n~  android:grantUriPermissions="true">~\n~  <meta-data~\n~  android:name="android.support.FILE_PROVIDER_PATHS"~\n~  android:resource="@xml/provider_paths"/>~\n~  </provider>~\n~)~\n~CreateResource(xml, provider_paths,~\n~   <files-path name="name" path="shared" />~\n~)~\n~AddPermission(android.permission.READ_EXTERNAL_STORAGE)~\n~~\n~'Correo gmail~\n~AddActivityText(Main,~\n~  <intent-filter>~\n~  <action android:name="android.intent.action.VIEW" />~\n~  <category android:name="android.intent.category.DEFAULT" />~\n~  <category android:name="android.intent.category.BROWSABLE" />~\n~  <data android:scheme="$PACKAGE$" />~\n~  </intent-filter>~\n~   )~\n~   CreateResourceFromFile(Macro, FirebaseAnalytics.GooglePlayBase)
+Module1=B4XMainPage
+Module2=|relative|..\DrawerManager
+Module3=GoogleAuthorization
+Module4=GoogleOAuth2
+Module5=MailCreator
+Module6=Ppal
+Module7=Starter
+NumberOfFiles=43
+NumberOfLibraries=24
+NumberOfModules=7
+Version=13.4
+@EndOfDesignText@
+#Region  Project Attributes 
+	#ApplicationLabel: LdM
+	#VersionCode: 1
+	#VersionName: 
+	'SupportedOrientations possible values: unspecified, landscape or portrait.
+	#SupportedOrientations: portrait
+	#CanInstallToExternalStorage: False
+	#BridgeLogger: True
+#End Region
+
+#Region  Activity Attributes 
+	#FullScreen: False
+	#IncludeTitle: False
+#End Region
+#AdditionalJar: com.google.android.gms:play-services-auth
+
+Sub Process_Globals
+	Public ActionBarHomeClicked As Boolean
+	
+	'Process globals
+	Dim Filtrar_Empleado As Int=1
+	Dim ftp As FTP
+	'Dim Tfno As Phone
+	Dim phone As Phone
+	Dim Result As List
+	Dim m As Map
+	Dim Contraseña_Real As String=""
+	Dim sf As StringFunctions
+End Sub
+
+Sub Globals
+
+	'Globals
+	Private xui As XUI
+	'Private Intro_Usuario As Button
+	'Private Contraseña As B4XFloatTextField
+	'Private Num_Usuario As B4XFloatTextField
+	'Private Recordar_Usuario As CheckBox
+	Private Label3 As Label
+	Dim kvs As KeyValueStore
+	Private Label2 As Label
+	Private Mem_Libre As Label
+	Private Provider As FileProvider
+	
+	Private Version As Label
+	Private Novedades As Label
+	Private Manual_Instrucciones As Label
+	
+	'Usuario animado
+	Private BtnSign As Button
+	Private Num_Usuario As EditText
+	Private LblEdit1 As Label
+	Private Lbledit2 As Label
+	Private LblTitle1 As Label
+	Private LblTitle2 As Label
+	Private PnlEdit1 As Panel
+	Private PnlEdit2 As Panel
+	Private PnlImage As Panel
+	Private PnlToolbar As Panel
+	Private Recordar_Usuario As CheckBox
+	Private ImageView1 As B4XView
+	Private Keyword As EditText
+	
+End Sub
+
+Sub Activity_Create(FirstTime As Boolean)
+	Activity.LoadLayout("usuario_ani")
+	Animaciones
+	Sleep(1200)
+	Version.Text="Version: " & Starter.Vers
+	kvs.Initialize(xui.DefaultFolder, "kvs.dat")
+	DateTime.DateFormat = "dd/MM/yyyy HH:mm:ss"
+	If kvs.Get("Ult_Conexion")<>Null Then
+		Label3.Text="Última conexión: " & DateTime.Date(kvs.Get("Ult_Conexion"))
+		Log(kvs.Get("Recordar_Usuario"))
+		If kvs.Get("Recordar_Usuario")=True Then
+			Recordar_Usuario.Checked=True
+			Num_Usuario.Text=kvs.Get("Num_Usuario")
+			Keyword.Text=kvs.Get("Contraseña")
+		End If
+	End If
+	Provider.Initialize
+	'Num_Usuario.TextField.Color = xui.Color_Transparent
+	'Num_Usuario.SmallLabelTextSize=10
+	'Num_Usuario.Update
+	'Contraseña.TextField.Color = xui.Color_Transparent
+	'Contraseña.SmallLabelTextSize=10
+	'Contraseña.Update
+	Label2.Text="© Realizado por David Pérez para la Starter.Empresa " & Starter.Empresa
+	'Pongo teclado numérico
+	'Dim xEdt As EditText = Num_Usuario.TextField
+	'xEdt.InputType = xEdt.INPUT_TYPE_NUMBERS
+
+	'CheckForGooglePlayServices
+	MemoryUsage
+	'Revisar_Nueva_Version
+End Sub
+Sub Activity_Resume
+	Starter.oauth2.CallFromResume(Activity.GetStartingIntent)
+End Sub
+'Template version: B4A-1.01
+
+
+'Program code should go into B4XMainPage and other pages.
+
+Sub Animaciones()
+	Dim jo As JavaObject=PnlToolbar.Background
+	jo.RunMethod("setCornerRadii",Array As  Object(Array As Float(0,0,0,0,500dip,150dip,500dip,150dip)))
+	
+	'ImageView1 type is B4XView
+	Dim img As B4XBitmap = xui.LoadBitmap(File.DirAssets, "pantalla_ppal_ico.jpg")
+	ImageView1.SetBitmap(CreateRoundBitmap(img, ImageView1.Width))
+
+	
+	Num_Usuario.Color=Colors.Transparent
+	Keyword.Color=Colors.Transparent
+	
+	PnlToolbar.SetVisibleAnimated(1000,True)
+	PnlToolbar.SetLayoutAnimated(1000,PnlToolbar.Left,0,PnlToolbar.Width,PnlToolbar.Height)
+	PnlImage.SetVisibleAnimated(1000,True)
+	
+	BtnSign.SetVisibleAnimated(1000,True)
+	BtnSign.SetLayoutAnimated(1000,50%x-(BtnSign.Width/2),BtnSign.Top,BtnSign.Width,BtnSign.Height)
+	Recordar_Usuario.SetVisibleAnimated(1000,True)
+	Recordar_Usuario.SetLayoutAnimated(1000,50%x-(Recordar_Usuario.Width/2),Recordar_Usuario.Top,Recordar_Usuario.Width,Recordar_Usuario.Height)
+	
+	LblTitle1.SetVisibleAnimated(1000,True)
+	LblTitle1.SetLayout(50%x-(LblTitle1.Width/2),LblTitle1.Top,LblTitle1.Width,LblTitle1.Height)
+	LblTitle2.SetVisibleAnimated(1000,True)
+	LblTitle2.SetLayout(50%x-(LblTitle2.Width/2),LblTitle2.Top,LblTitle2.Width,LblTitle2.Height)
+	
+	PnlEdit1.SetVisibleAnimated(1000,True)
+	PnlEdit1.SetLayoutAnimated(1000,50%x-(PnlEdit1.Width/2),PnlEdit1.Top,PnlEdit1.Width,PnlEdit1.Height)
+	PnlEdit2.SetVisibleAnimated(1000,True)
+	PnlEdit2.SetLayoutAnimated(1000,50%x-(PnlEdit2.Width/2),PnlEdit2.Top,PnlEdit2.Width,PnlEdit2.Height)
+	
+	SetButtonTintList(Recordar_Usuario,Colors.Red, Colors.ARGB(255,59,108,166))
+End Sub
+
+Sub CreateRoundBitmap (Input As B4XBitmap, Size As Int) As B4XBitmap
+	If Input.Width <> Input.Height Then
+		'if the image is not square then we crop it to be a square.
+		Dim l As Int = Min(Input.Width, Input.Height)
+		Input = Input.Crop(Input.Width / 2 - l / 2, Input.Height / 2 - l / 2, l, l)
+	End If
+	Dim c As B4XCanvas
+	Dim xview As B4XView = xui.CreatePanel("")
+	xview.SetLayoutAnimated(0, 0, 0, Size, Size)
+	c.Initialize(xview)
+	Dim path As B4XPath
+	path.InitializeOval(c.TargetRect)
+	c.ClipPath(path)
+	c.DrawBitmap(Input.Resize(Size, Size, False), c.TargetRect)
+	c.RemoveClip
+	c.DrawCircle(c.TargetRect.CenterX, c.TargetRect.CenterY, c.TargetRect.Width / 2 - 2dip, xui.Color_White, False, 5dip) 'comment this line to remove the border
+	c.Invalidate
+	Dim res As B4XBitmap = c.CreateBitmap
+	c.Release
+	Return res
+End Sub
+Sub SetButtonTintList(View As View, Disabled As Int, Enabled As Int)	'Para cambiar los colores de un check list
+	Dim States(2,1) As Int
+	Dim sd As StateListDrawable 'ignore
+	States(0, 0) = sd.State_Enabled
+	States(1, 0) = sd.State_Disabled
+	Dim Color(2) As Int = Array As Int(Enabled, Disabled)
+	Dim CSL As JavaObject
+	CSL.InitializeNewInstance("android.content.res.ColorStateList",Array(States,Color))
+	Dim jo As JavaObject
+	jo.InitializeStatic("android.support.v4.widget.CompoundButtonCompat")
+	jo.RunMethod("setButtonTintList", Array(View, CSL))
+End Sub
+'Sub CheckForGooglePlayServices As Boolean
+'	Dim GoogleApiAvailablity As JavaObject
+'	GoogleApiAvailablity = GoogleApiAvailablity.InitializeStatic("com.google.android.gms.common.GoogleApiAvailability").RunMethod("getInstance", Null)
+'	Dim context As JavaObject
+'	context.InitializeContext
+'	If GoogleApiAvailablity.RunMethod("isGooglePlayServicesAvailable", Array(context)) <> 0 Then
+'		GoogleApiAvailablity.RunMethod("makeGooglePlayServicesAvailable", Array(context))
+'		Return False
+'	End If
+'	Return True
+'End Sub
+Public  Sub MemoryUsage As String
+	Dim r            As Reflector
+	Dim Text        As String
+         
+	Dim MaxMemory    As Long
+	Dim FreeMemory   As Long
+	Dim TotalMemory As Long
+	Dim UsedMemory   As Long
+	Dim TotalFree   As Long
+         
+         
+	r.Target    = r.RunStaticMethod("java.lang.Runtime", "getRuntime", Null, Null)
+         
+	MaxMemory      = r.RunMethod("maxMemory")
+	FreeMemory    = r.RunMethod("freeMemory")
+	TotalMemory   = r.RunMethod("totalMemory")
+	UsedMemory   = TotalMemory - FreeMemory
+	TotalFree   = MaxMemory   - UsedMemory
+         
+	Text = "  Max Memory = " &NumberFormat2((MaxMemory/(1024*1024)), 1, 2, 2, True) &" MB"                        _
+                     &CRLF &" Total Free        = " &NumberFormat2((TotalFree/(1024*1024)), 1, 2, 2, True) &" MB"       _ 
+                   &CRLF &" Total Memory = " &NumberFormat2((TotalMemory/(1024*1024)), 1, 2, 2, True) &" MB"            _                 
+                   &CRLF &" Used Memory = " &NumberFormat2((UsedMemory/(1024*1024)), 1, 2, 2, True) &" MB"               _
+                   &CRLF &"  Free Memory = " &NumberFormat2((FreeMemory/(1024*1024)), 1, 2, 2, True) &" MB"          
+                 
+	Log("  Max Memory = " & NumberFormat2((MaxMemory   / (1024*1024)), 1, 2, 2, True) & " MB")
+	Log("Total Free   = " & NumberFormat2((UsedMemory      / (1024*1024)), 1, 2, 2, True) & " MB")
+	Log("Total Memory = " & NumberFormat2((TotalMemory    / (1024*1024)), 1, 2, 2, True) & " MB")
+	Log(" Used Memory = " & NumberFormat2((UsedMemory      / (1024*1024)), 1, 2, 2, True) & " MB")
+	Log(" Free Memory = " & NumberFormat2((FreeMemory      / (1024*1024)), 1, 2, 2, True) & " MB")
+       
+	Mem_Libre.Text="Memoria libre/max: "   & NumberFormat2((FreeMemory      / (1024*1024)), 1, 2, 2, True) & " MB/ " & NumberFormat2((MaxMemory   / (1024*1024)), 1, 2, 2, True) & " MB"
+         
+         
+	Return Text
+End Sub
+Sub BtnSign_Click
+	kvs.Put("Ult_Conexion", DateTime.Now)
+	kvs.Put("Recordar_Usuario",Recordar_Usuario.Checked)
+	If Recordar_Usuario.Checked Then
+		xui.SetDataFolder("kvs")
+		kvs.Put("Num_Usuario",Num_Usuario.Text)
+		kvs.Put("Contraseña",Keyword.Text)
+	End If
+	ProgressDialogShow("Comprobando credenciales")
+	Dim Consulta As String ="SELECT * FROM " & Starter.BD_Empleados & " WHERE Cod_Empleado='" & Num_Usuario.Text & "'"
+	Log(Consulta)
+	EjecutarConsulta(Consulta, Filtrar_Empleado)
+	'Wait for JobDone
+
+
+
+End Sub
+
+Private Sub Keyword_FocusChanged (HasFocus As Boolean)
+	Dim colord As ColorDrawable
+	colord.Initialize2(0xfFF1EDEE,45,2dip,0xfF507AE7)
+	PnlEdit2.Background=colord
+	colord.Initialize2(0xfFF1EDEE,45,2dip,Colors.Transparent)
+	PnlEdit1.Background=colord
+	
+	Keyword.HintColor=0xFF505050
+	Num_Usuario.HintColor=0xFFA1A1A1
+	
+	Lbledit2.TextColor=0xFF505050
+	LblEdit1.TextColor=0xFFA1A1A1
+End Sub
+Private Sub Num_Usuario_FocusChanged (HasFocus As Boolean)
+	Dim colord As ColorDrawable
+	colord.Initialize2(0xfFF1EDEE,45,2dip,0xfF507AE7)
+	PnlEdit1.Background=colord
+	colord.Initialize2(0xfFF1EDEE,45,2dip,Colors.Transparent)
+	PnlEdit2.Background=colord
+	
+	Keyword.HintColor=0xFFA1A1A1
+	Num_Usuario.HintColor=0xFF505050
+	
+	Lbledit2.TextColor=0xFFA1A1A1
+	LblEdit1.TextColor=0xFF505050
+End Sub
+
+Sub EjecutarConsulta(Query As String, JobName As String)
+	Dim job As HttpJob
+	job.Initialize(JobName, Me)
+	'job.PostString("https://dapesan.000webhostapp.com/Almacen.php", Query)
+	job.PostString(Starter.Enlace_Php, Query)
+	'job.PostString("https://dapesan.cf/Almacen.php", Query)
+	'job.PostString("https://hosting104.6am.es/Almacen.php", Query)
+	'job.PostString("https://db01.6am.es/Almacen.php", Query)
+	'job.PostString("https://equimodal.com/Almacen.php", Query)
+
+End Sub
+Sub JobDone(job As HttpJob)
+	ProgressDialogHide
+	If job.Success Then
+		Dim Res As String
+		Res = job.GetString
+		Log("Response from server: " & Res)
+		Dim parser As JSONParser
+		parser.Initialize(Res)
+		Select job.JobName
+			Case Filtrar_Empleado
+				Result = parser.NextArray 'returns a list with maps
+				If Result.Size>0 Then
+					m = Result.Get(0)
+					Contraseña_Real=m.Get("Contraseña")
+					If Keyword.Text=Contraseña_Real Then
+						StartActivity(Ppal)
+						Ppal.Num_Usuario=Num_Usuario.Text
+						Ppal.Nombre_Usuario= m.Get("Nombre_Completo")
+						'Ppal.Nombre_Usuario=m.Get("Nombre")
+						Activity.Finish
+						'B4XPages.ShowPage("Check_Rellenar")
+					Else
+						ToastMessageShow("La contraseña no es correcta",False)
+					End If
+					
+				Else
+					ToastMessageShow("El usuario no existe. Habla con el administrador del programa",False)
+				End If
+		End Select
+	Else
+		Log(job.ErrorMessage)
+		ToastMessageShow("Error: " & job.ErrorMessage, True)
+	End If
+	job.Release
+	'Return True
+End Sub
+'Sub Activity_Click
+'	Tfno.HideKeyboard(Me)
+
+'End Sub
+
+
+
+
+
+Private Sub Ayuda_Click
+	Dim FileName As String = "Instrucciones_FotoDoc.pdf"
+	If File.Exists(File.DirAssets, FileName) Then
+		Try
+			File.Copy(File.DirAssets, FileName, Starter.Provider.SharedFolder, FileName)
+			Dim in As Intent
+			in.Initialize(in.ACTION_VIEW, "")
+			Starter.Provider.SetFileUriAsIntentData(in, FileName)
+			'Type must be set after calling SetFileUriAsIntentData
+			'in.SetType("application/" & T & "*")
+			in.SetType("application/pdf")
+			StartActivity(in)
+		Catch
+			Log(LastException.Message)
+		End Try
+	Else
+		ToastMessageShow("No encuentro el fichero de ayuda",False)
+	End If
+	
+End Sub
+Private Sub Revisar_Nueva_Version
+	ftp.Initialize("FTP", Starter.ftp_Host, 21, Starter.ftp_Usuario, Starter.ftp_Clave)
+	ftp.PassiveMode=True
+	ftp.DownloadFile("/public_html/Apks/" & Starter.Nombre_Aplicacion & ".inf", False, Provider.SharedFolder, Starter.Nombre_Aplicacion & ".inf")
+	Wait for FTP_DownloadCompleted(ServerPath As String, Success As Boolean)
+	If Success=True Then
+		Dim txtlist As List=File.ReadList(Provider.Initialize, Starter.Nombre_Aplicacion & ".inf")
+		Dim s As String = txtlist.Get(0)		'Primera linea del fichero
+		Dim ver As String = sf.Mid(s,(sf.InString(s,"=")+2),sf.Len(s)-(sf.InString(s,"=")+1))
+		Log("Version actual:" & Starter.Vers & " - Versión más reciente:" & ver)
+		If ver<>Starter.Vers Then
+			'Msgbox2Async("Detecto que hay una nueva versión del programa. Es recomendable estar actualizado ¿Quieres instalarla ahora?", "Nueva versión", "Sí", "", "No", LoadBitmap(File.DirAssets, "Exclamacion.png"),True)
+			'Wait For Msgbox_Result (Resultado As Int)
+			'If Resultado = DialogResponse.POSITIVE Then
+			Dim Dialog As B4XDialog
+			Dialog.Initialize(Activity)
+			Dialog.Title = "Nueva versión"
+			Dim rs As ResumableSub = Dialog.Show("Detecto que hay una nueva versión del programa. Es recomendable estar actualizado ¿Quieres instalarla ahora?","Si","","Cancelar")
+			Wait For (rs) Complete (Resultado As Int)
+			If Resultado = xui.DialogResponse_Positive Then
+				Wait For (CheckInstallationRequirements) Complete (Result1 As Boolean)
+				If Result1 Then
+					ftp.Initialize("FTP", Starter.ftp_Host, 21, Starter.ftp_Usuario, Starter.ftp_Clave)
+					ftp.PassiveMode=True
+					ftp.DownloadFile("/public_html/Apks/" & Starter.Nombre_Aplicacion & ".apk", False, Starter.Provider.SharedFolder, Starter.Nombre_Aplicacion & ".apk")
+					ProgressDialogShow("Encontrada una nueva versión del programa. Procediendo a su descarga")
+					Wait for FTP_DownloadCompleted(ServerPath As String, Success As Boolean)
+					If Success=True Then
+						kvs.Put("Nueva_Version",True)		'Para avisar que hay una nueva versión cuando se cargue el nuevo programa y que saque un resumen de cambios
+						SendInstallIntent (Starter.Nombre_Aplicacion & ".apk")
+
+					Else
+						
+						ToastMessageShow("Ha habido algún problema con la descarga del archivo. Apaga la conexión de datos y vuélvela a encender",False)
+					End If
+				End If
+			End If
+		End If
+	Else
+		ToastMessageShow("No consigo conectar con el servidor. Prueba a apagar y encender los datos y vuelve a ejecutar la aplicación",False)
+	End If
+
+End Sub
+Private Sub Resumen_Cambios (Ver As String)
+	Log(Ver)
+	'Sacar un mensaje con los cambios
+	Dim txtlist As List=File.ReadList(Provider.Initialize, Starter.Nombre_Aplicacion & ".inf")
+	Dim Linea_Ini As Int=0
+	Dim Linea_Fin As Int=0
+	For i=1 To txtlist.Size-1
+		Log(txtlist.Get(i) & "-" & sf.Left(txtlist.Get(i),7))
+		If Linea_Ini>0 And Linea_Fin=0 And sf.Left(txtlist.Get(i),7)="Version" Then Linea_Fin=i-1	'La última linea la marca la siguiente palabra version
+		If txtlist.Get(i)="Version " & Ver Then	Linea_Ini=i+1						'Busca la linea del fichero .inf donde coincide la versión que se va a instalar
+	Next
+	Dim Texto_Vers As String=""
+	Log(Linea_Ini & "-" & Linea_Fin)
+	For i=Linea_Ini To Linea_Fin
+		If Texto_Vers="" Then
+			Texto_Vers=Texto_Vers & txtlist.Get(i)
+		Else
+			Texto_Vers=Texto_Vers & CRLF & txtlist.Get(i)
+		End If
+	Next
+	MsgboxAsync(Texto_Vers, "Novedades de la versión " & Ver)
+	kvs.Put("Nueva_Version",False)
+End Sub
+
+Sub FTP_DownloadProgress (ServerPath As String, TotalDownloaded As Long, Total As Long)
+	Dim s As String
+	s = "Downloaded " & Round(TotalDownloaded / 1000) & "KB"
+	If Total > 0 Then s = s & " out of " & Round(Total / 1000) & "KB"
+	Log(s)
+End Sub
+Sub FTP_DownloadCompleted (ServerPath As String, Success As Boolean) 'As Boolean
+	Log(ServerPath & ", Success=" & Success)
+	If Success = False Then Log(LastException.Message)
+	'Return True
+End Sub
+
+'Para instalar APKs
+Private Sub CheckInstallationRequirements As ResumableSub
+	If File.ExternalWritable = False Then
+		MsgboxAsync("Storage card not available. Make sure that your device is not connected in USB storage mode.", "")
+		Return False
+	Else If phone.SdkVersion >= 26 And CanRequestPackageInstalls = False Then
+		MsgboxAsync("Please allow me to install applications.", "")
+		Wait For Msgbox_Result1(Result1 As Int)
+		Dim in As Intent
+		in.Initialize("android.settings.MANAGE_UNKNOWN_APP_SOURCES", "package:" & Application.PackageName)
+		StartActivity(in)
+		Wait For Activity_Resume '<-- wait for Activity_Resume
+		Return CanRequestPackageInstalls
+	Else If CheckNonMarketAppsEnabled = False Then
+		MsgboxAsync("Please enable installation of non-market applications." & CRLF & "Under Settings - Security - Unknown sources" _
+			 & CRLF & "Or Settings - Applications - Unknown sources", "")
+		Return False
+	Else
+		Return True
+	End If
+End Sub
+Private Sub CanRequestPackageInstalls As Boolean
+	Dim ctxt As JavaObject
+	ctxt.InitializeContext
+	Dim PackageManager As JavaObject = ctxt.RunMethod("getPackageManager", Null)
+	Return PackageManager.RunMethod("canRequestPackageInstalls", Null)
+End Sub
+Private Sub CheckNonMarketAppsEnabled As Boolean
+	If phone.SdkVersion >= 26 Then Return True
+	If phone.SdkVersion < 17 Or phone.SdkVersion >= 21 Then
+		Return phone.GetSettings("install_non_market_apps") = "1"
+	Else
+		Dim context As JavaObject
+		context.InitializeContext
+		Dim resolver As JavaObject = context.RunMethod("getContentResolver", Null)
+		Dim global As JavaObject
+		global.InitializeStatic("android.provider.Settings.Global")
+		Return global.RunMethod("getString", Array(resolver, "install_non_market_apps")) = "1"
+	End If
+End Sub
+Private Sub SendInstallIntent (Fichero As String)
+	Dim ApkName As String = Fichero
+	Log(ApkName)
+	'File.copy(File.DirAssets, ApkName, Starter.Provider.SharedFolder, ApkName)
+	Dim i As Intent
+	If phone.SdkVersion >= 24 Then
+		i.Initialize("android.intent.action.INSTALL_PACKAGE", Starter.Provider.GetFileUri(ApkName))
+		i.Flags = Bit.Or(i.Flags, 1) 'FLAG_GRANT_READ_URI_PERMISSION
+	Else
+		i.Initialize(i.ACTION_VIEW, "file://" & File.Combine(Starter.Provider.SharedFolder, ApkName))
+		i.SetType("application/vnd.android.package-archive")
+	End If
+	StartActivity(i)
+End Sub
+
+Private Sub Novedades_Click
+	Resumen_Cambios(Starter.Vers)
+End Sub
+Private Sub Manual_Instrucciones_Click
+	Dim FileName As String = "Instrucciones_FotoDoc.pdf"
+	If File.Exists(File.DirAssets, FileName) Then
+		Try
+			File.Copy(File.DirAssets, FileName, Starter.Provider.SharedFolder, FileName)
+			Dim in As Intent
+			in.Initialize(in.ACTION_VIEW, "")
+			Starter.Provider.SetFileUriAsIntentData(in, FileName)
+			'Type must be set after calling SetFileUriAsIntentData
+			'in.SetType("application/" & T & "*")
+			in.SetType("application/pdf")
+			StartActivity(in)
+		Catch
+			Log(LastException.Message)
+		End Try
+	Else
+		ToastMessageShow("No encuentro el fichero de ayuda",False)
+	End If
+End Sub
+
